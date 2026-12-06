@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">My<span>Notes.</span></h2>
+            <p class="small-text">YOUR PERSONAL SPACE</p>
+
+            <nav>
+                <button class="nav-btn active" data-filter="all">▦ All Notes</button>
+                <button class="nav-btn" data-filter="pinned">★ Pinned</button>
+                <button class="nav-btn" data-filter="Study">📚 Study</button>
+                <button class="nav-btn" data-filter="Personal">👤 Personal</button>
+                <button class="nav-btn" data-filter="Work">💼 Work</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <h3>Stay organized!</h3>
+                <p>Keep your ideas and important thoughts in one place.</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="small-text">YOUR WORKSPACE</p>
+                    <h1>My Notes</h1>
+                    <p class="subtitle">Save your thoughts, ideas and plans.</p>
+                </div>
+
+                <button class="add-btn" id="addNote">+ Create Note</button>
+            </header>
+
+            <section class="toolbar">
+                <input type="text" id="searchInput" placeholder="Search your notes...">
+                <p id="noteCount">0 notes</p>
+            </section>
+
+            <section class="notes-container" id="notesContainer">
+                <!-- Notes will appear here -->
+            </section>
+
+            <div class="empty-state" id="emptyState">
+                <h2>No notes found!</h2>
+                <p>Create your first note to get started.</p>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Add / Edit Note Popup -->
+    <div class="modal" id="noteModal">
+        <div class="modal-content">
+            <h2 id="modalHeading">Create a Note</h2>
+
+            <input type="text" id="noteTitle" placeholder="Enter note title">
+
+            <textarea id="noteContent" placeholder="Write something..."></textarea>
+
+            <select id="noteCategory">
+                <option value="Study">Study</option>
+                <option value="Personal">Personal</option>
+                <option value="Work">Work</option>
+            </select>
+
+            <div class="modal-buttons">
+                <button class="cancel-btn" id="cancelBtn">Cancel</button>
+                <button class="save-btn" id="saveNote">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
